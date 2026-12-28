@@ -1,8 +1,8 @@
 class Tidyup < Formula
   desc "Sort a folder by file type, with preview and undo"
   homepage "https://github.com/eenesyilmz/tidyup"
-  url "https://github.com/eenesyilmz/tidyup/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "cb4ca7be6a25e634db1146f5342a9319209a7e74dc00f286434e830e90fedc23"
+  url "https://github.com/eenesyilmz/tidyup/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "f629415e0aeeaea331cc746c65707c8f192b3a19c86e78c4e40b687a582d334d"
   license "MIT"
 
   depends_on :macos
